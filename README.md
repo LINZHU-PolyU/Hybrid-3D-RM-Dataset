@@ -53,10 +53,7 @@ The **hybrid-resolution dataset** contains two components:
 
 ### Full Dataset
 
-| Source        | Link                                                                      | Size   | Notes              |
-|---------------|---------------------------------------------------------------------------|--------|--------------------|
-| Google Drive  | [Download](https://drive.google.com/drive/folders/YOUR_FOLDER_ID)         | ~XX GB | Recommended        |
-| Baidu Netdisk | [Download](https://pan.baidu.com/s/YOUR_LINK) (Code: `xxxx`)              | ~XX GB | For users in China |
+The download link will be released once the paper is accepted.
 
 ## Contact
 
